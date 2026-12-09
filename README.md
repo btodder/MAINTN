@@ -17,7 +17,8 @@ A lightweight maintenance-reminder tracker. Add recurring tasks — replacing a 
 - Vite
 - Vercel (hosting + Speed Insights)
 
-## Getting started
+## Remaining items
+- fix calendar button
 
 ### GitHub Codespaces (recommended)
 
